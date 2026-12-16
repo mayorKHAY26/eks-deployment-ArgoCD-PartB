@@ -1,0 +1,43 @@
+# AWS credentials
+.aws/
+credentials
+
+# Kubernetes credentials
+.kube/
+kubeconfig
+kubeconfig.yaml
+
+# Secrets and environment variables
+.env
+.env.*
+secrets.yaml
+secrets.yml
+secret-values.yaml
+*.pem
+*.key
+
+# Helm packaged charts
+*.tgz
+
+# Terraform (for future use)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
